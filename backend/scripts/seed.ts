@@ -142,6 +142,7 @@ async function main() {
 
   // 7. Journal entries. entry_no is set by hand (1, 2 per user), because
   //    saving in parallel could make the auto-number hook collide.
+  // the main design is done using apis
   await insertAll(JournalEntry, [
     { user_id: users.maya._id, entry_no: 1, entry_date: new Date("2026-11-03"), mood: "great", content: "Strong session today and a calm morning flow.", activities: [{ activity_id: acts.sunSalutation._id, duration_minutes: 20 }, { activity_id: acts.plank._id, duration_minutes: 5 }] },
     { user_id: users.maya._id, entry_no: 2, entry_date: new Date("2026-11-05"), mood: "good", content: "Short walk before work.", activities: [{ activity_id: acts.easyWalk._id, duration_minutes: 25 }] },
