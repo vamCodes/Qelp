@@ -6,7 +6,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx watch server.ts",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "seed:catalog": "tsx scripts/seed-catalog.ts",
+    "seed:resources": "tsx scripts/seed-resources.ts"
   },
   "keywords": [],
   "author": "",
