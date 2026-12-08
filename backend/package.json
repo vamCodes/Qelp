@@ -8,7 +8,8 @@
     "dev": "tsx watch server.ts",
     "start": "node dist/index.js",
     "seed:catalog": "tsx scripts/seed-catalog.ts",
-    "seed:resources": "tsx scripts/seed-resources.ts"
+    "seed:resources": "tsx scripts/seed-resources.ts",
+    "seed:articles": "tsx scripts/seed-articles.ts"
   },
   "keywords": [],
   "author": "",

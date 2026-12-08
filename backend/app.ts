@@ -1,6 +1,9 @@
 import express from "express";
 import authRoutes from "./routes/authroutes.js";
 import activityRoutes from "./routes/activities.js";
+import profileRoutes from "./routes/profile.js";
+import communityRoutes from "./routes/community.js";
+import articlesRoutes from "./routes/articles.js";
 import topicRoutes from "./routes/topics.js";
 import listRoutes from "./routes/lists.js";
 import journalRoutes from "./routes/journal.js";
@@ -27,6 +30,9 @@ export function createApp() {
    app.use("/api/discussions", discussionRoutes);
 app.use("/api/resources", resourceRoutes);
 app.use("/api/bookmarks", bookmarkRoutes);
+app.use("/api/profile", profileRoutes);
+app.use("/api/community", communityRoutes);
+app.use("/api/articles", articlesRoutes);
 
 
 

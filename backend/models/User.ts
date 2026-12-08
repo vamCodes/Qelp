@@ -7,6 +7,9 @@ const profileSchema = new Schema(
     goals: { type: [String], default: [] },
     pronouns: { type: String, trim: true, maxlength: 40 },
     bio: { type: String, maxlength: 500 },
+    sexuality:    { type: String, enum: ["lesbian","gay","bisexual","pansexual","asexual","queer","straight","questioning"] },
+    avatar:       { type: String, default: "orb" },
+    ring:         { type: String, default: "none" },
     visibility: { type: String, enum: ["public", "private"], default: "private" },
   },
   { _id: false }
