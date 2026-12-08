@@ -1,4 +1,4 @@
-```markdown
+
 # Qelp
 
 Full-stack personalized wellness platform and MongoDB data management system built with TypeScript, Node.js, Express, Mongoose, and React Native / Expo.
@@ -254,6 +254,3 @@ qelp/
 
 Shivam Singh
 
-```
-
-```
